@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../../HOMESTAY_BACKEND-main"
+		},
+		{
+			"path": ".."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "HOMESTAY_SAMPLE_FRONTEND-main"
+	}
+}

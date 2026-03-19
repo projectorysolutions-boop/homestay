@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VQuint × Maison Terra — Curated Living, Redefined</title>
+    <meta name="description"
+        content="A strategic partnership between VQuint Travel and Maison Terra Homestays. Bespoke itineraries meet architectural masterpieces for an unmatched travel experience.">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LodgingBusiness",
+        "name": "Maison Terra Boutique Homestays",
+        "description": "Architecturally distinct boutique homestays curated in partnership with VQuint Travel.",
+        "partner": {
+            "@type": "TravelAgency",
+            "name": "VQuint Travel"
+        },
+        "amenityFeature": [
+            {"@type": "LocationFeatureSpecification", "name": "Private Pool", "value": true},
+            {"@type": "LocationFeatureSpecification", "name": "Chef's Kitchen", "value": true},
+            {"@type": "LocationFeatureSpecification", "name": "Concierge Service", "value": true}
+        ]
+    }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='16' fill='%231a2a1a'/%3E%3Ctext x='50' y='68' font-family='Georgia,serif' font-size='58' font-weight='700' fill='%23f0e9db' text-anchor='middle'%3EV%3C/text%3E%3Crect x='60' y='28' width='1.5' height='44' fill='%239ab490' rx='1'/%3E%3Ctext x='76' y='56' font-family='Arial,sans-serif' font-size='14' font-weight='400' fill='%23b8ccb0' text-anchor='middle'%3EM%3C/text%3E%3Ctext x='76' y='70' font-family='Arial,sans-serif' font-size='14' font-weight='400' fill='%23b8ccb0' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
+    <link rel="apple-touch-icon"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='16' fill='%231a2a1a'/%3E%3Ctext x='50' y='68' font-family='Georgia,serif' font-size='58' font-weight='700' fill='%23f0e9db' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- NAVIGATION -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <nav class="nav" id="mainNav">
+        <div class="nav__inner">
+            <a href="#" class="nav__logo">
+                <span class="nav__logo-v">VQUINT</span>
+                <span class="nav__logo-sep"></span>
+                <span class="nav__logo-m">MAISON TERRA</span>
+            </a>
+            <div class="nav__links" id="navLinks">
+                <a href="#synergy" class="nav__link">The Synergy</a>
+                <a href="#properties" class="nav__link">Properties</a>
+                <a href="#booking" class="nav__link">Book</a>
+                <a href="#technical" class="nav__link">For Partners</a>
+                <a href="admin/index.html" class="nav__link nav__link--admin">Admin Panel</a>
+            </div>
+            <button class="nav__cta" onclick="scrollToSection('booking')">Begin Your Stay</button>
+            <button class="nav__mobile-toggle" id="mobileToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- HERO SECTION — Cinematic Value Proposition -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <header class="hero" id="hero">
+        <div class="hero__bg">
+            <img class="hero__bg-img"
+                src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=2400&h=1600&fit=crop&q=85"
+                alt="Minimalist architectural villa nestled in a lush mountain forest" loading="eager">
+            <div class="hero__bg-overlay"></div>
+            <div class="hero__bg-grain"></div>
+        </div>
+
+        <div class="hero__content">
+            <p class="hero__eyebrow" data-animate="fade-up">A&ensp;VQUINT&ensp;&middot;&ensp;MAISON
+                TERRA&ensp;Partnership</p>
+            <h1 class="hero__title" data-animate="fade-up" data-delay="100">
+                <span class="hero__title-line">Curated</span>
+                <span class="hero__title-line hero__title-line--italic">Living</span>
+            </h1>
+            <p class="hero__subtitle" data-animate="fade-up" data-delay="200">
+                Where bespoke itineraries converge with architecturally distinct homestays.<br>
+                Every stay is a narrative. Every journey, intentional.
+            </p>
+            <div class="hero__actions" data-animate="fade-up" data-delay="300">
+                <a href="#properties" class="btn btn--primary">Explore Exclusive Stays</a>
+                <a href="#synergy" class="btn btn--ghost">Discover The Synergy</a>
+            </div>
+            <div class="hero__stats" data-animate="fade-up" data-delay="400">
+                <div class="hero__stat">
+                    <span class="hero__stat-number" data-count="12">0</span>
+                    <span class="hero__stat-label">Curated Properties</span>
+                </div>
+                <div class="hero__stat-divider"></div>
+                <div class="hero__stat">
+                    <span class="hero__stat-number" data-count="98">0</span><span
+                        class="hero__stat-number-suffix">%</span>
+                    <span class="hero__stat-label">Guest Satisfaction</span>
+                </div>
+                <div class="hero__stat-divider"></div>
+                <div class="hero__stat">
+                    <span class="hero__stat-number" data-count="4">0</span>
+                    <span class="hero__stat-label">Destinations</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero__scroll-indicator">
+            <span>Scroll</span>
+            <div class="hero__scroll-line"></div>
+        </div>
+    </header>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- THE VQUINT SYNERGY — Strategic Partnership Pitch -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <section class="synergy" id="synergy">
+        <div class="container">
+            <!-- Header -->
+            <div class="synergy__header" data-animate="fade-up">
+                <span class="section-header__tag">01 — The Partnership</span>
+                <h2 class="synergy__heading">The VQuint Synergy:<br><em>Engineered for Growth.</em></h2>
+                <p class="synergy__subheading">
+                    A seamless integration of architectural homestays and bespoke travel itineraries,
+                    powered by structured data.
+                </p>
+            </div>
+
+            <!-- 3-Pillar Grid -->
+            <div class="synergy__pillars" data-animate="fade-up">
+                <div class="synergy__pillar">
+                    <div class="synergy__pillar-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2">
+                            <circle cx="16" cy="24" r="10" />
+                            <circle cx="32" cy="24" r="10" />
+                            <path d="M22.5 18.5c2.5 2 2.5 9 0 11" opacity=".4" />
+                            <path d="M25.5 18.5c-2.5 2-2.5 9 0 11" opacity=".4" />
+                        </svg>
+                    </div>
+                    <div class="synergy__pillar-num">01</div>
+                    <h3 class="synergy__pillar-title">Unified Ecosystem</h3>
+                    <p class="synergy__pillar-desc">
+                        Directly integrate Maison Terra’s live availability into premium
+                        travel agency portals. No double bookings, no friction.
+                    </p>
+                </div>
+
+                <div class="synergy__pillar">
+                    <div class="synergy__pillar-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2">
+                            <rect x="10" y="8" width="28" height="8" rx="2" />
+                            <rect x="10" y="20" width="28" height="8" rx="2" />
+                            <rect x="10" y="32" width="28" height="8" rx="2" />
+                            <circle cx="38" cy="12" r="4" fill="currentColor" opacity=".12" />
+                            <path d="M36.5 12l1.5 1.5 2-2" stroke-width="1" />
+                        </svg>
+                    </div>
+                    <div class="synergy__pillar-num">02</div>
+                    <h3 class="synergy__pillar-title">Structured Data Sharing</h3>
+                    <p class="synergy__pillar-desc">
+                        Property highlights, high-resolution media, and dynamic pricing
+                        sync instantly, enriching the guest experience before they even arrive.
+                    </p>
+                </div>
+
+                <div class="synergy__pillar">
+                    <div class="synergy__pillar-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2">
+                            <path d="M8 38V18l8-8h16l8 8v20" />
+                            <path d="M14 38V24l10-6 10 6v14" opacity=".35" />
+                            <path d="M24 18v-8" stroke-dasharray="2 2" />
+                            <path d="M20 38V30l4-2 4 2v8" />
+                            <path d="M28 14l6-4" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <div class="synergy__pillar-num">03</div>
+                    <h3 class="synergy__pillar-title">Conversion Architecture</h3>
+                    <p class="synergy__pillar-desc">
+                        A frictionless inquiry-to-itinerary flow designed to maximize
+                        visibility and drive measurable booking conversions for both partners.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Visual Anchor — Dashboard Mockup -->
+            <div class="synergy__visual" data-animate="fade-up">
+                <div class="synergy__visual-frame">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1600&h=900&fit=crop&q=85"
+                        alt="Luxury interior through architectural glass walls — representing the convergence of technology and physical space"
+                        loading="lazy" class="synergy__visual-img">
+                    <!-- Glassmorphism Data Overlay -->
+                    <div class="synergy__overlay">
+                        <div class="synergy__overlay-row">
+                            <span class="synergy__overlay-label">Sync Status</span>
+                            <span class="synergy__overlay-value synergy__overlay-value--live">
+                                <span class="synergy__overlay-dot"></span> Live
+                            </span>
+                        </div>
+                        <div class="synergy__overlay-row">
+                            <span class="synergy__overlay-label">Properties Active</span>
+                            <span class="synergy__overlay-value">12</span>
+                        </div>
+                        <div class="synergy__overlay-row">
+                            <span class="synergy__overlay-label">Agent Portals</span>
+                            <span class="synergy__overlay-value">38</span>
+                        </div>
+                        <div class="synergy__overlay-row">
+                            <span class="synergy__overlay-label">Avg. Response</span>
+                            <span class="synergy__overlay-value">1.8 hrs</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA -->
+            <div class="synergy__cta-row" data-animate="fade-up">
+                <a href="#technical" class="synergy__cta">
+                    BECOME A STRATEGIC PARTNER
+                    <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M4 10h12M12 6l4 4-4 4" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- PROPERTY LOOKBOOK -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <section class="properties" id="properties">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-header__tag">02 — The Collection</span>
+                <p class="lookbook-eyebrow">UNIFIED INVENTORY. CURATED AESTHETICS.</p>
+                <h2 class="section-header__title">Featured Residences</h2>
+                <p class="section-header__desc">
+                    Each property in the Maison Terra collection is selected for its architectural
+                    integrity, environmental harmony, and proximity to culturally significant landmarks.
+                </p>
+            </div>
+
+            <!-- Bento Lookbook Grid -->
+            <div class="lookbook" data-animate="fade-up">
+
+                <!-- 1 · Hero — The Verdant Canopy -->
+                <div class="lookbook-card lookbook-card--hero">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1600&h=1200&fit=crop&q=85"
+                        alt="The Verdant Canopy — luxury glass villa overlooking Coorg forest canopy" loading="lazy">
+                    <div class="lookbook-card__label">
+                        <span class="lookbook-card__name">The Verdant Canopy</span>
+                        <span class="lookbook-card__location">Coorg, Karnataka</span>
+                    </div>
+                    <div class="lookbook-card__overlay">
+                        <div class="lookbook-card__data">
+                            <div class="lookbook-card__stat">
+                                <span class="lookbook-card__stat-value">2,800</span>
+                                <span class="lookbook-card__stat-label">sq ft</span>
+                            </div>
+                            <div class="lookbook-card__stat">
+                                <span class="lookbook-card__stat-value">6</span>
+                                <span class="lookbook-card__stat-label">Guests</span>
+                            </div>
+                        </div>
+                        <div class="lookbook-card__amenities">
+                            <span>Private Infinity Pool</span>
+                            <span>Chef's Kitchen</span>
+                        </div>
+                        <a href="#booking" class="lookbook-card__cta"
+                            onclick="preselectProperty('The Verdant Canopy')">Explore Gallery</a>
+                    </div>
+                </div>
+
+                <!-- 2 · Tall — The Lakeside Pavilion -->
+                <div class="lookbook-card lookbook-card--tall">
+                    <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800&h=1200&fit=crop&q=80"
+                        alt="The Lakeside Pavilion — palatial lakeside hotel at golden hour, Udaipur" loading="lazy">
+                    <div class="lookbook-card__label">
+                        <span class="lookbook-card__name">The Lakeside Pavilion</span>
+                        <span class="lookbook-card__location">Udaipur, Rajasthan</span>
+                    </div>
+                    <div class="lookbook-card__overlay">
+                        <div class="lookbook-card__data">
+                            <div class="lookbook-card__stat">
+                                <span class="lookbook-card__stat-value">4,200</span>
+                                <span class="lookbook-card__stat-label">sq ft</span>
+                            </div>
+                            <div class="lookbook-card__stat">
+                                <span class="lookbook-card__stat-value">8</span>
+                                <span class="lookbook-card__stat-label">Guests</span>
+                            </div>
+                        </div>
+                        <div class="lookbook-card__amenities">
+                            <span>Lake View Suite</span>
+                            <span>Heritage Courtyard</span>
+                        </div>
+                        <a href="#booking" class="lookbook-card__cta"
+                            onclick="preselectProperty('The Lakeside Pavilion')">Explore Gallery</a>
+                    </div>
+                </div>
+
+                <!-- 3 · Standard — The Cliff House -->
+                <div class="lookbook-card">
+                    <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&h=600&fit=crop&q=80"
+                        alt="The Cliff House — luxury architectural homestay, Goa" loading="lazy">
+                    <div class="lookbook-card__label">
+                        <span class="lookbook-card__name">The Cliff House</span>
+                        <span class="lookbook-card__location">Assagao, North Goa</span>
+                    </div>
+                    <div class="lookbook-card__overlay">
+                        <div class="lookbook-card__data">
+                            <div class="lookbook-card__stat">
+                                <span class="lookbook-card__stat-value">1,800</span>
+                                <span class="lookbook-card__stat-label">sq ft</span>
+                            </div>
+                            <div class="lookbook-card__stat">
+                                <span class="lookbook-card__stat-value">4</span>
+                                <span class="lookbook-card__stat-label">Guests</span>
+                            </div>
+                        </div>
+                        <div class="lookbook-card__amenities">
+                            <span>Ocean Panorama</span>
+                            <span>Rooftop Terrace</span>
+                        </div>
+                        <a href="#booking" class="lookbook-card__cta"
+                            onclick="preselectProperty('The Cliff House')">Explore Gallery</a>
+                    </div>
+                </div>
+
+                <!-- 4 · Wide — The Heritage Estate -->
+                <div class="lookbook-card lookbook-card--wide">
+                    <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1200&h=600&fit=crop&q=80"
+                        alt="The Heritage Estate — grand Rajasthani palace architecture, Jaipur" loading="lazy">
+                    <div class="lookbook-card__label">
+                        <span class="lookbook-card__name">The Heritage Estate</span>
+                        <span class="lookbook-card__location">Jaipur, Rajasthan</span>
+                    </div>
+                    <div class="lookbook-card__overlay">
+                        <div class="lookbook-card__data">
+                            <div class="lookbook-card__stat">
+                                <span class="lookbook-card__stat-value">5,400</span>
+                                <span class="lookbook-card__stat-label">sq ft</span>
+                            </div>
+                            <div class="lookbook-card__stat">
+                                <span class="lookbook-card__stat-value">10</span>
+                                <span class="lookbook-card__stat-label">Guests</span>
+                            </div>
+                        </div>
+                        <div class="lookbook-card__amenities">
+                            <span>Royal Garden</span>
+                            <span>Private Spa</span>
+                        </div>
+                        <a href="#booking" class="lookbook-card__cta"
+                            onclick="preselectProperty('The Heritage Estate')">Explore Gallery</a>
+                    </div>
+                </div>
+
+                <!-- 5 · Standard — The Cedar Lodge -->
+                <div class="lookbook-card">
+                    <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=800&h=600&fit=crop&q=80"
+                        alt="The Cedar Lodge — snow-blanketed alpine cabin, Manali" loading="lazy">
+                    <div class="lookbook-card__label">
+                        <span class="lookbook-card__name">The Cedar Lodge</span>
+                        <span class="lookbook-card__location">Old Manali, Himachal Pradesh</span>
+                    </div>
+                    <div class="lookbook-card__overlay">
+                        <div class="lookbook-card__data">
+                            <div class="lookbook-card__stat">
+                                <span class="lookbook-card__stat-value">3,100</span>
+                                <span class="lookbook-card__stat-label">sq ft</span>
+                            </div>
+                            <div class="lookbook-card__stat">
+                                <span class="lookbook-card__stat-value">6</span>
+                                <span class="lookbook-card__stat-label">Guests</span>
+                            </div>
+                        </div>
+                        <div class="lookbook-card__amenities">
+                            <span>Mountain Panorama</span>
+                            <span>Stone Fireplace</span>
+                        </div>
+                        <a href="#booking" class="lookbook-card__cta"
+                            onclick="preselectProperty('The Cedar Lodge')">Explore Gallery</a>
+                    </div>
+                </div>
+
+                <!-- 6 · Wide — The Glasshouse -->
+                <div class="lookbook-card lookbook-card--wide">
+                    <img src="https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=1200&h=600&fit=crop&q=80"
+                        alt="The Glasshouse — modern glass architecture amid lush Munnar tea plantations"
+                        loading="lazy">
+                    <div class="lookbook-card__label">
+                        <span class="lookbook-card__name">The Glasshouse</span>
+                        <span class="lookbook-card__location">Munnar, Kerala</span>
+                    </div>
+                    <div class="lookbook-card__overlay">
+                        <div class="lookbook-card__data">
+                            <div class="lookbook-card__stat">
+                                <span class="lookbook-card__stat-value">2,200</span>
+                                <span class="lookbook-card__stat-label">sq ft</span>
+                            </div>
+                            <div class="lookbook-card__stat">
+                                <span class="lookbook-card__stat-value">4</span>
+                                <span class="lookbook-card__stat-label">Guests</span>
+                            </div>
+                        </div>
+                        <div class="lookbook-card__amenities">
+                            <span>Tea Plantation View</span>
+                            <span>Floor-to-Ceiling Glass</span>
+                        </div>
+                        <a href="#booking" class="lookbook-card__cta"
+                            onclick="preselectProperty('The Glasshouse')">Explore Gallery</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- DIGITAL CONCIERGE — Bespoke Enquiry -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <section class="concierge" id="booking">
+        <div class="container">
+            <div class="concierge__eyebrow" data-animate="fade-up">
+                <span class="section-header__tag">03 — Digital Concierge</span>
+            </div>
+
+            <div class="concierge__grid" data-animate="fade-up">
+                <!-- Left Column — Why VQuint -->
+                <div class="concierge__why">
+                    <h2 class="concierge__title">Your Journey,<br><em>Architected.</em></h2>
+                    <p class="concierge__lead">
+                        Every VQuint stay is a collaboration between you, the property host,
+                        and our concierge team. Share your intent — we'll shape the rest.
+                    </p>
+
+                    <div class="concierge__pillars">
+                        <div class="concierge__pillar">
+                            <div class="concierge__pillar-icon">
+                                <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2">
+                                    <path d="M8 32V12l12-8 12 8v20" />
+                                    <rect x="15" y="22" width="10" height="10" rx="1" />
+                                    <line x1="20" y1="22" x2="20" y2="32" />
+                                    <circle cx="20" cy="16" r="3" stroke-dasharray="2 2" />
+                                </svg>
+                            </div>
+                            <div class="concierge__pillar-text">
+                                <h4>Tailored Itineraries</h4>
+                                <p>Every stay is designed around your rhythm, not a template.</p>
+                            </div>
+                        </div>
+
+                        <div class="concierge__pillar">
+                            <div class="concierge__pillar-icon">
+                                <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2">
+                                    <path d="M6 28c0-6 6-10 14-10s14 4 14 10" />
+                                    <circle cx="20" cy="12" r="6" />
+                                    <path d="M30 18l4 4-4 4" stroke-dasharray="2 2" />
+                                </svg>
+                            </div>
+                            <div class="concierge__pillar-text">
+                                <h4>Direct Host Communication</h4>
+                                <p>Speak with the property host — not a call center.</p>
+                            </div>
+                        </div>
+
+                        <div class="concierge__pillar">
+                            <div class="concierge__pillar-icon">
+                                <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2">
+                                    <circle cx="20" cy="20" r="14" />
+                                    <path d="M20 10v10l7 4" />
+                                    <circle cx="20" cy="20" r="2" fill="currentColor" />
+                                </svg>
+                            </div>
+                            <div class="concierge__pillar-text">
+                                <h4>Instant Availability</h4>
+                                <p>Real-time verification — no back-and-forth required.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column — Enquiry Form -->
+                <div class="concierge__form-card">
+                    <div class="concierge__form-header">
+                        <h3 class="concierge__form-title">Begin Your Stay</h3>
+                        <p class="concierge__form-subtitle">All fields shape your itinerary</p>
+                    </div>
+
+                    <form class="concierge__form" id="conciergeForm" onsubmit="return false;">
+                        <div class="float-field">
+                            <input type="text" id="cf-name" class="float-field__input" placeholder=" " required>
+                            <label for="cf-name" class="float-field__label">Full Name</label>
+                        </div>
+
+                        <div class="float-field">
+                            <input type="email" id="cf-email" class="float-field__input" placeholder=" " required>
+                            <label for="cf-email" class="float-field__label">Email Address</label>
+                        </div>
+
+                        <div class="concierge__form-row">
+                            <div class="float-field">
+                                <input type="text" id="cf-dates" class="float-field__input" placeholder=" "
+                                    onfocus="(this.type='date')" onblur="(this.type=this.value?'date':'text')">
+                                <label for="cf-dates" class="float-field__label">Travel Dates</label>
+                            </div>
+                            <div class="float-field">
+                                <select id="cf-guests" class="float-field__input float-field__select" required>
+                                    <option value="" disabled selected hidden></option>
+                                    <option value="1-2">1 – 2 Guests</option>
+                                    <option value="3-4">3 – 4 Guests</option>
+                                    <option value="5-6">5 – 6 Guests</option>
+                                    <option value="7+">7+ (Multi-property)</option>
+                                </select>
+                                <label for="cf-guests" class="float-field__label">Number of Guests</label>
+                            </div>
+                        </div>
+
+                        <div class="float-field">
+                            <select id="cf-property" class="float-field__input float-field__select">
+                                <option value="" disabled selected hidden></option>
+                                <option value="verdant-canopy">The Verdant Canopy — Coorg</option>
+                                <option value="lakeside-pavilion">The Lakeside Pavilion — Udaipur</option>
+                                <option value="cliff-house">The Cliff House — Goa</option>
+                                <option value="cedar-lodge">The Cedar Lodge — Manali</option>
+                                <option value="surprise">Surprise me</option>
+                            </select>
+                            <label for="cf-property" class="float-field__label">Property Preference</label>
+                        </div>
+
+                        <div class="float-field">
+                            <textarea id="cf-requests" class="float-field__input float-field__textarea" placeholder=" "
+                                rows="4"></textarea>
+                            <label for="cf-requests" class="float-field__label">Special Requests or Preferences</label>
+                        </div>
+
+                        <!-- Synergy Data Toggle -->
+                        <label class="sync-toggle">
+                            <input type="checkbox" id="cf-sync" checked>
+                            <span class="sync-toggle__track">
+                                <span class="sync-toggle__thumb"></span>
+                            </span>
+                            <span class="sync-toggle__text">Sync my preferences for future VQuint Partner Stays</span>
+                        </label>
+
+                        <button type="button" class="concierge__cta" id="conciergeSubmit" onclick="submitConcierge()">
+                            REQUEST BESPOKE STAY
+                        </button>
+
+                        <p class="concierge__trust">
+                            Your inquiry is sent directly to the Maison Terra host and VQuint
+                            concierge for a <strong>2-hour response guarantee.</strong>
+                        </p>
+                    </form>
+
+                    <!-- Success State -->
+                    <div class="concierge__success" id="conciergeSuccess">
+                        <div class="concierge__success-icon">
+                            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="32" cy="32" r="28" />
+                                <path d="M20 32l8 8 16-16" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h3 class="concierge__success-title">Inquiry Received</h3>
+                        <p class="concierge__success-text">
+                            Your dedicated concierge is reviewing your request. Expect a
+                            personalized itinerary within 2 hours.
+                        </p>
+                        <p class="concierge__success-ref">Reference: <strong id="conciergeRef">VQ-2026-XXXX</strong></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- THE VQUINT STANDARD -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <section class="vqs" id="technical">
+        <div class="container">
+            <div class="vqs__eyebrow" data-animate="fade-up">
+                <span class="section-header__tag">04 — The VQuint Standard</span>
+            </div>
+
+            <div class="vqs__grid" data-animate="fade-up">
+                <!-- Left Column — Cinematic Editorial Portrait -->
+                <div class="vqs__visual">
+                    <div class="vqs__img-frame">
+<img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=900&h=1350&fit=crop&q=85" alt="Curator reviewing interior design swatches and architectural details" loading="lazy">                    </div>
+                    <span class="vqs__visual-caption">Every detail, elevated.</span>
+                </div>
+
+                <!-- Right Column — The Core Philosophy -->
+                <div class="vqs__philosophy">
+                    <h2 class="vqs__title">The Art of<br><em>Curation</em></h2>
+                    <p class="vqs__lead">
+                        We don't just list properties; we elevate them. Every Maison Terra
+                        partnership is backed by VQuint's rigorous standards for design,
+                        tech, and narrative.
+                    </p>
+
+                    <!-- The 3 Pillars -->
+                    <div class="vqs__pillars">
+                        <div class="vqs__pillar">
+                            <div class="vqs__pillar-icon">
+                                <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2">
+                                    <rect x="6" y="10" width="28" height="22" rx="2" />
+                                    <path d="M6 16h28" />
+                                    <path d="M16 4v6M24 4v6" />
+                                    <path d="M13 22h5M13 26h3" opacity=".6" />
+                                    <circle cx="28" cy="24" r="4" stroke-dasharray="2 2" />
+                                </svg>
+                            </div>
+                            <div class="vqs__pillar-text">
+                                <h4>Architectural Integrity</h4>
+                                <p>Every home is vetted for spatial harmony, heritage, and modern luxury.</p>
+                            </div>
+                        </div>
+
+                        <div class="vqs__pillar">
+                            <div class="vqs__pillar-icon">
+                                <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2">
+                                    <rect x="4" y="8" width="32" height="22" rx="3" />
+                                    <circle cx="20" cy="19" r="6" />
+                                    <circle cx="20" cy="19" r="2.5" />
+                                    <path d="M10 19h4M26 19h4" opacity=".4" />
+                                    <path d="M4 34h32" stroke-dasharray="3 3" opacity=".3" />
+                                </svg>
+                            </div>
+                            <div class="vqs__pillar-text">
+                                <h4>Cinematic Visual Storytelling</h4>
+                                <p>We bring your property to life through professional-grade photography, dynamic lighting, and immersive media that captures its true soul.</p>
+                            </div>
+                        </div>
+
+                        <div class="vqs__pillar">
+                            <div class="vqs__pillar-icon">
+                                <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2">
+                                    <path d="M20 6C13.4 6 8 11.4 8 18v4c0 2.2 1.8 4 4 4h2v-8h-2c-.4 0-.7.1-1 .2V18c0-5 4-9 9-9s9 4 9 9v.2c-.3-.1-.6-.2-1-.2h-2v8h2c2.2 0 4-1.8 4-4v-4c0-6.6-5.4-12-12-12z" />
+                                    <path d="M16 32h8" stroke-linecap="round" opacity=".5" />
+                                    <circle cx="20" cy="35" r="2" opacity=".3" />
+                                </svg>
+                            </div>
+                            <div class="vqs__pillar-text">
+                                <h4>White-Glove Tech Support</h4>
+                                <p>Your calendar and pricing are managed by our silent, secure ecosystem — giving you back your time.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="mailto:partners@vquint.com" class="vqs__cta">
+                        Read Our Partner Manifesto
+                        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M4 10h12M12 6l4 4-4 4" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- FOOTER — Editorial Directory -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <footer class="footer">
+        <div class="container">
+
+            <!-- Newsletter / Insider Capture -->
+            <div class="footer__reserve">
+                <h3 class="footer__reserve-title">Join The VQuint Reserve.</h3>
+                <p class="footer__reserve-sub">
+                    Gain priority access to unlisted architectural stays and partner-only insights.
+                </p>
+                <form class="footer__reserve-form" onsubmit="return false;">
+                    <div class="footer__reserve-field">
+                        <input type="email" class="footer__reserve-input" placeholder="Your email address" required>
+                        <button type="submit" class="footer__reserve-btn" aria-label="Subscribe">
+                            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M4 10h12M12 6l4 4-4 4" />
+                            </svg>
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Divider -->
+            <div class="footer__divider"></div>
+
+            <!-- Main Navigation Grid -->
+            <div class="footer__grid">
+                <!-- Brand Anchor -->
+                <div class="footer__brand">
+                    <div class="footer__logo">
+                        <span class="footer__logo-v">VQUINT</span>
+                        <span class="footer__logo-sep"></span>
+                        <span class="footer__logo-m">MAISON TERRA</span>
+                    </div>
+                    <p class="footer__tagline">
+                        Curated Living. Bespoke journeys meet architectural distinction.
+                    </p>
+                </div>
+
+                <!-- Col 1: For Travelers -->
+                <div class="footer__col">
+                    <h5 class="footer__col-title">For Travelers</h5>
+                    <a href="#properties" class="footer__link">Curated Itineraries</a>
+                    <a href="#booking" class="footer__link">Bespoke Concierge</a>
+                    <a href="#synergy" class="footer__link">The VQuint Standard</a>
+                    <a href="#" class="footer__link">Guest FAQ</a>
+                </div>
+
+                <!-- Col 2: For Partners -->
+                <div class="footer__col">
+                    <h5 class="footer__col-title">For Partners</h5>
+                    <a href="#technical" class="footer__link">Join the Network</a>
+                    <a href="#technical" class="footer__link">Structured Data Portal</a>
+                    <a href="mailto:partners@vquint.com" class="footer__link">API Documentation</a>
+                    <a href="#" class="footer__link">Owner Dashboard</a>
+                </div>
+
+                <!-- Col 3: Legal & Trust -->
+                <div class="footer__col">
+                    <h5 class="footer__col-title">Legal & Trust</h5>
+                    <a href="#" class="footer__link">Data Privacy Ethics</a>
+                    <a href="#" class="footer__link">Terms of Stay</a>
+                    <a href="#" class="footer__link">Partnership Agreement</a>
+                </div>
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="footer__bottom">
+                <p>&copy; 2026 VQuint Hospitality Technologies. All rights reserved. Designed for the Intentional
+                    Traveler.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+
+</html>
